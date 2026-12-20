@@ -1,0 +1,73 @@
+{
+  "smartphone": "phone",
+  "mobile_phone": "phone",
+  "cell_phone": "phone",
+
+  "earphones": "headphones",
+  "earbuds": "headphones",
+  "wireless_earbuds": "headphones",
+  "headset": "headphones",
+
+  "smartwatch": "watch",
+  "smart_watch": "watch",
+
+  "curtain": "curtains",
+
+  "dinner_set": "tableware",
+  "tea_set": "tableware",
+
+  "karaoke_microphone": "microphone",
+
+  "coat_rack": "clothes_rack",
+
+  "powerbank": "power_bank",
+
+  "knife_set": "knife",
+
+  "flash_drive": "usb_drive",
+  "usb_flash_drive": "usb_drive",
+
+  "fridge": "refrigerator",
+
+  "office_chair": "chair",
+
+  "desk": "table",
+  "coffee_table": "table",
+  "dining_table": "table",
+  "standing_desk": "table",
+
+  "food_container": "containers",
+  "container": "containers",
+
+  "sports_bottle": "bottle",
+
+  "bluetooth_speaker": "speaker",
+
+  "handbag": "bag",
+
+  "electric_kettle": "kettle",
+  "notebook_computer": "laptop",
+
+  "television": "tv",
+  "couch": "sofa",
+  "vacuum": "vacuum_cleaner",
+  "microwave_oven": "microwave",
+  "washingmachine": "washing_machine",
+  "hairdryer": "hair_dryer",
+  "tshirt": "t_shirt",
+  "sneaker": "sneakers",
+
+  "dumbbell": "dumbbells",
+  "pencil": "pencils",
+  "marker": "markers",
+  "measuring_cup": "measuring_cups",
+  "packing_cube": "packing_cubes",
+  "resistance_band": "resistance_bands",
+  "wiper_blade": "wiper_blades",
+  "file_cabinet": "filing_cabinet",
+  "welder": "welding_machine",
+  "air_compressor": "compressor",
+  "toy_railway": "toy_train",
+  "bookcase": "bookshelf",
+  "record_player": "turntable"
+}
