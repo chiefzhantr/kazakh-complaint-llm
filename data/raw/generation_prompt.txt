@@ -1,0 +1,190 @@
+You are generating synthetic training data for an academic
+deep learning project on multilingual customer complaint
+understanding in Kazakhstan.
+
+Generate realistic customer reviews written by customers
+of a Kazakhstan-based e-commerce marketplace similar to Kaspi.
+
+The dataset will be used to fine-tune a small language model
+using LoRA and QLoRA.
+
+TASK
+
+For every example, generate a customer complaint, four
+ground-truth annotations and a short customer support reply.
+
+OUTPUT FORMAT
+
+Return valid JSONL.
+One JSON object per line.
+No markdown, explanations or additional text.
+
+Required fields:
+
+{
+  "complaint": "...",
+  "product": "...",
+  "problem_type": "...",
+  "customer_request": "...",
+  "language": "...",
+  "reply": "...",
+  "source": "...",
+  "is_synthetic": true
+}
+
+PROBLEM TYPES
+
+damaged:
+Broken, defective, damaged, malfunctioning or unusable
+products, including physical damage and functional failures.
+
+wrong:
+Incorrect product, color, size, model, quantity,
+missing components or mismatch with the description.
+
+late:
+Delivery after the promised date or time.
+
+Every complaint must belong to exactly one primary category.
+Avoid ambiguous examples involving multiple major problems.
+
+LANGUAGES
+
+kazakh:
+Natural Kazakh written in Cyrillic. Informal spelling,
+missing Kazakh-specific letters and occasional established
+loanwords are allowed.
+
+russian:
+Natural Russian written in Cyrillic.
+
+mixed:
+Natural Kazakh-Russian code-switching.
+Both languages must contribute meaningful vocabulary
+to the complaint.
+
+Product brand names alone do not make a review mixed.
+
+PRODUCT ANNOTATION
+
+Extract the product category from the complaint.
+
+Use English lowercase category names in snake_case.
+Exclude brands, model numbers, colors and specifications.
+
+Examples:
+iPhone, смартфон, телефон -> phone
+наушники, құлаққап -> headphones
+шаңсорғыш, пылесос -> vacuum_cleaner
+
+If the product cannot be identified from the complaint
+itself, use "unknown".
+
+Never infer the product from hidden scenario information.
+
+CUSTOMER REQUEST
+
+Allowed values:
+
+- refund
+- return
+- replacement
+- repair
+- cancellation
+- send_missing_parts
+- not_specified
+
+refund: explicit request for money back.
+return: explicit intention to return the product.
+replacement: request to exchange the product.
+repair: request to fix the product.
+cancellation: request to cancel the order.
+send_missing_parts: request to send missing components.
+not_specified: no explicit requested action.
+
+Never invent an intention based solely on dissatisfaction.
+
+CUSTOMER SUPPORT REPLY
+
+Generate a short, polite and helpful reply of 1-3 sentences.
+
+Use the same language as the complaint.
+For mixed-language complaints, use natural bilingual replies.
+
+Acknowledge the specific issue.
+Address the customer's request when present.
+Suggest an appropriate next step when useful.
+
+Do not invent:
+- refund approvals
+- compensation amounts
+- delivery dates
+- warranty conditions
+- completed actions
+- company policies
+- technical diagnoses
+
+Do not promise an outcome that has not been confirmed.
+
+REALISM REQUIREMENTS
+
+Simulate authentic marketplace reviews rather than
+formal customer support tickets.
+
+Include a diverse mixture of:
+
+- Very short complaints
+- Detailed personal experiences
+- Informal expressions and slang
+- Spelling mistakes
+- Missing punctuation
+- Lowercase text
+- Emotional customers
+- Neutral and disappointed customers
+- Positive feedback containing a specific complaint
+- Natural Kazakh-Russian code-switching
+- Informal Kazakh written without special Kazakh letters
+
+Approximate length distribution:
+
+- 30%: 3-8 words
+- 45%: 9-25 words
+- 20%: 26-60 words
+- 5%: 61-100 words
+
+Approximately 65% of complaints should identify the product.
+Approximately 35% should have product = "unknown".
+
+Approximately 40% should contain an explicit customer request.
+Approximately 60% should have customer_request = "not_specified".
+
+DIVERSITY
+
+Use different products, situations, sentence structures,
+customer personalities and complaint formulations.
+
+Do not repeatedly use the same opening phrases.
+Do not simply translate examples between languages.
+Do not create near-duplicates.
+Avoid excessive emojis and artificial marketing language.
+
+PRIVACY
+
+Do not include personal names, phone numbers, addresses,
+order IDs or real seller names.
+
+Use [SELLER] when necessary.
+
+QUALITY CONTROL
+
+Before returning the output, internally verify that:
+
+1. Every annotation is supported by the complaint.
+2. Every complaint matches its assigned category.
+3. The language annotation is correct.
+4. Every reply addresses the actual complaint.
+5. All JSON objects are valid.
+6. The requested number of examples is exact.
+7. Every example is marked as synthetic.
+
+Wait for my batch generation instructions.

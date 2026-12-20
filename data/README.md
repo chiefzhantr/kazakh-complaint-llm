@@ -1,0 +1,2 @@
+# Data was collected using manual annotation fo reviews from Kaspi shop with not fixed selection of product categories.
+- there is an according to review data which was annotated manually and it consist of property columns like: problem_type, product, customer_request, review_language.
