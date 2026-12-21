@@ -1,0 +1,14 @@
+{
+    "method": "QLoRA",
+    "quantization": "nf4",
+    "double_quant": true,
+    "gpu": "Tesla T4",
+    "rank": 16,
+    "seed": 42,
+    "training_time_sec": 774.8851850860001,
+    "peak_vram_gib": {
+        "gpu_0": 6.966556072235107
+    },
+    "best_eval_loss": 0.5940895080566406,
+    "trainable_params": 8798208
+}

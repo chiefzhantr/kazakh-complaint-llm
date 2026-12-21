@@ -1,0 +1,10 @@
+,0
+product,0.4857142857142857
+problem_type,0.8523809523809524
+customer_request,0.8714285714285714
+language,0.9
+accuracy,0.7773809523809524
+valid_json,1.0
+validation_time_sec,249.597376382
+samples_per_sec,0.8413549975725803
+batch_size,8.0
