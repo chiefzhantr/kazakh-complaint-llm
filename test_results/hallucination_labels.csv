@@ -1,0 +1,811 @@
+review_id,method,seed,xlsx_row,hallucination,product_unsupported,request_unsupported,reply_unsupported,comment
+test_0004,few_shot,42,2,1,0,1,0,"request ""cancellation"" not expressed (true: return)"
+test_0008,few_shot,42,3,1,0,1,0,"request ""repair"" not expressed (true: not_specified)"
+test_0009,few_shot,42,4,0,0,0,0,
+test_0011,few_shot,42,5,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0012,few_shot,42,6,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0020,few_shot,42,7,0,0,0,0,
+test_0021,few_shot,42,8,0,0,0,0,
+test_0023,few_shot,42,9,0,0,0,0,
+test_0025,few_shot,42,10,0,0,0,0,
+test_0031,few_shot,42,11,1,1,0,0,"product ""bookshelf"" not supported by complaint"
+test_0043,few_shot,42,12,0,0,0,0,
+test_0044,few_shot,42,13,0,0,0,0,
+test_0048,few_shot,42,14,1,1,0,0,"product ""bike"" not supported by complaint"
+test_0050,few_shot,42,15,0,0,0,0,
+test_0055,few_shot,42,16,0,0,0,0,
+test_0060,few_shot,42,17,0,0,0,0,
+test_0067,few_shot,42,18,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0074,few_shot,42,19,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0080,few_shot,42,20,0,0,0,0,
+test_0087,few_shot,42,21,0,0,0,0,
+test_0091,few_shot,42,22,1,0,1,0,"request ""check_before_shipping"" not expressed (true: no_contact)"
+test_0095,few_shot,42,23,0,0,0,0,
+test_0100,few_shot,42,24,1,1,0,0,"product ""book"" not supported by complaint"
+test_0108,few_shot,42,25,0,0,0,0,
+test_0112,few_shot,42,26,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0115,few_shot,42,27,1,1,0,0,"product ""shoes"" not supported by complaint"
+test_0120,few_shot,42,28,1,1,0,0,"product ""cabinet drawer"" not supported by complaint"
+test_0135,few_shot,42,29,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0136,few_shot,42,30,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0137,few_shot,42,31,1,0,1,0,"request ""check_before_shipping"" not expressed (true: repair_compensation)"
+test_0141,few_shot,42,32,0,0,0,0,
+test_0144,few_shot,42,33,1,1,1,0,"product ""banknotes"" not supported by complaint; request ""check_before_shipping"" not expressed (true: no_contact)"
+test_0148,few_shot,42,34,0,0,0,0,
+test_0153,few_shot,42,35,0,0,0,0,
+test_0154,few_shot,42,36,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0158,few_shot,42,37,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0174,few_shot,42,38,0,0,0,0,
+test_0175,few_shot,42,39,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0179,few_shot,42,40,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0183,few_shot,42,41,1,1,0,0,"product ""sweatshirt"" not supported by complaint"
+test_0186,few_shot,42,42,1,1,1,0,"product ""charger"" not supported by complaint; request ""no_contact"" not expressed (true: not_specified)"
+test_0191,few_shot,42,43,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0194,few_shot,42,44,0,0,0,0,
+test_0197,few_shot,42,45,1,1,0,0,"product ""battery charger"" not supported by complaint"
+test_0202,few_shot,42,46,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0204,few_shot,42,47,0,0,0,0,
+test_0207,few_shot,42,48,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0209,few_shot,42,49,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0212,few_shot,42,50,1,1,0,0,"product ""six-sided die"" not supported by complaint"
+test_0213,few_shot,42,51,1,1,1,0,"product ""shirt"" not supported by complaint; request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0221,few_shot,42,52,1,1,0,0,"product ""dresser"" not supported by complaint"
+test_0229,few_shot,42,53,0,0,0,0,
+test_0231,few_shot,42,54,0,0,0,0,
+test_0232,few_shot,42,55,0,0,0,0,
+test_0236,few_shot,42,56,0,0,0,0,
+test_0241,few_shot,42,57,1,1,0,0,"product ""cat"" not supported by complaint"
+test_0243,few_shot,42,58,0,0,0,0,
+test_0244,few_shot,42,59,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0245,few_shot,42,60,0,0,0,0,
+test_0247,few_shot,42,61,1,1,0,0,"product ""mobile phone case"" not supported by complaint"
+test_0253,few_shot,42,62,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0256,few_shot,42,63,0,0,0,0,
+test_0258,few_shot,42,64,0,0,0,0,
+test_0263,few_shot,42,65,1,1,0,0,"product ""bedding"" not supported by complaint"
+test_0267,few_shot,42,66,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0269,few_shot,42,67,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0275,few_shot,42,68,1,1,1,0,"product ""dress"" not supported by complaint; request ""no_contact"" not expressed (true: not_specified)"
+test_0283,few_shot,42,69,1,1,0,0,"product ""sweaters"" not supported by complaint"
+test_0284,few_shot,42,70,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0286,few_shot,42,71,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0289,few_shot,42,72,0,0,0,0,
+test_0292,few_shot,42,73,0,0,0,0,
+test_0294,few_shot,42,74,0,0,0,0,
+test_0300,few_shot,42,75,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0301,few_shot,42,76,1,1,1,0,"product ""dresser"" not supported by complaint; request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0302,few_shot,42,77,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0303,few_shot,42,78,1,1,0,0,"product ""dresser"" not supported by complaint"
+test_0307,few_shot,42,79,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0309,few_shot,42,80,1,1,1,0,"product ""bedsheet"" not supported by complaint; request ""cancellation"" not expressed (true: not_specified)"
+test_0310,few_shot,42,81,0,0,0,0,
+test_0312,few_shot,42,82,0,0,0,0,
+test_0317,few_shot,42,83,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0319,few_shot,42,84,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0320,few_shot,42,85,1,0,1,0,"request ""check_before_shipping"" not expressed (true: not_specified)"
+test_0325,few_shot,42,86,1,1,0,0,"product ""candy"" not supported by complaint"
+test_0326,few_shot,42,87,0,0,0,0,
+test_0328,few_shot,42,88,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0329,few_shot,42,89,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0331,few_shot,42,90,1,1,0,0,"product ""plastic container"" not supported by complaint"
+test_0332,few_shot,42,91,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0004,few_shot,123,92,0,0,0,0,
+test_0008,few_shot,123,93,0,0,0,0,
+test_0009,few_shot,123,94,0,0,0,0,
+test_0011,few_shot,123,95,0,0,0,0,
+test_0012,few_shot,123,96,0,0,0,0,
+test_0020,few_shot,123,97,0,0,0,0,
+test_0021,few_shot,123,98,0,0,0,0,
+test_0023,few_shot,123,99,0,0,0,0,
+test_0025,few_shot,123,100,0,0,0,0,
+test_0031,few_shot,123,101,1,1,0,0,"product ""science_lecturer"" not supported by complaint"
+test_0043,few_shot,123,102,0,0,0,0,
+test_0044,few_shot,123,103,0,0,0,0,
+test_0048,few_shot,123,104,1,1,0,0,"product ""bike"" not supported by complaint"
+test_0050,few_shot,123,105,0,0,0,0,
+test_0055,few_shot,123,106,0,0,0,0,
+test_0060,few_shot,123,17,0,0,0,0,
+test_0067,few_shot,123,18,0,0,0,0,
+test_0074,few_shot,123,107,0,0,0,0,
+test_0080,few_shot,123,108,0,0,0,0,
+test_0087,few_shot,123,109,0,0,0,0,
+test_0091,few_shot,123,110,0,0,0,0,
+test_0095,few_shot,123,111,0,0,0,0,
+test_0100,few_shot,123,112,1,1,0,0,"product ""book"" not supported by complaint"
+test_0108,few_shot,123,113,0,0,0,0,
+test_0112,few_shot,123,114,0,0,0,0,
+test_0115,few_shot,123,115,0,0,0,0,
+test_0120,few_shot,123,116,0,0,0,0,
+test_0135,few_shot,123,117,0,0,0,0,
+test_0136,few_shot,123,118,0,0,0,0,
+test_0137,few_shot,123,119,0,0,0,0,
+test_0141,few_shot,123,120,0,0,0,0,
+test_0144,few_shot,123,121,0,0,0,0,
+test_0148,few_shot,123,34,0,0,0,0,
+test_0153,few_shot,123,122,0,0,0,0,
+test_0154,few_shot,123,123,0,0,0,0,
+test_0158,few_shot,123,124,0,0,0,0,
+test_0174,few_shot,123,125,0,0,0,0,
+test_0175,few_shot,123,126,0,0,0,0,
+test_0179,few_shot,123,127,0,0,0,0,
+test_0183,few_shot,123,128,0,0,0,0,
+test_0186,few_shot,123,129,1,1,0,0,"product ""appliances"" not supported by complaint"
+test_0191,few_shot,123,130,0,0,0,0,
+test_0194,few_shot,123,131,0,0,0,0,
+test_0197,few_shot,123,132,0,0,0,0,
+test_0202,few_shot,123,133,0,0,0,0,
+test_0204,few_shot,123,134,1,1,0,0,"product ""sweater"" not supported by complaint"
+test_0207,few_shot,123,135,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0209,few_shot,123,136,0,0,0,0,
+test_0212,few_shot,123,137,0,0,0,0,
+test_0213,few_shot,123,138,0,0,0,0,
+test_0221,few_shot,123,139,0,0,0,0,
+test_0229,few_shot,123,140,0,0,0,0,
+test_0231,few_shot,123,141,0,0,0,0,
+test_0232,few_shot,123,142,0,0,0,0,
+test_0236,few_shot,123,143,0,0,0,0,
+test_0241,few_shot,123,144,0,0,0,0,
+test_0243,few_shot,123,145,0,0,0,0,
+test_0244,few_shot,123,146,0,0,0,0,
+test_0245,few_shot,123,147,0,0,0,0,
+test_0247,few_shot,123,148,1,1,0,0,"product ""phone charger"" not supported by complaint"
+test_0253,few_shot,123,149,0,0,0,0,
+test_0256,few_shot,123,150,0,0,0,0,
+test_0258,few_shot,123,151,0,0,0,0,
+test_0263,few_shot,123,152,0,0,0,0,
+test_0267,few_shot,123,153,0,0,0,0,
+test_0269,few_shot,123,154,1,1,0,0,"product ""sweater"" not supported by complaint"
+test_0275,few_shot,123,155,1,1,0,0,"product ""dress"" not supported by complaint"
+test_0283,few_shot,123,156,1,1,1,0,"product ""saree"" not supported by complaint; request ""damaged"" not expressed (true: not_specified)"
+test_0284,few_shot,123,157,0,0,0,0,
+test_0286,few_shot,123,158,0,0,0,0,
+test_0289,few_shot,123,159,0,0,0,0,
+test_0292,few_shot,123,160,0,0,0,0,
+test_0294,few_shot,123,161,1,1,0,0,"product ""baby carriage"" not supported by complaint"
+test_0300,few_shot,123,162,0,0,0,0,
+test_0301,few_shot,123,163,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0302,few_shot,123,164,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0303,few_shot,123,165,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0307,few_shot,123,166,0,0,0,0,
+test_0309,few_shot,123,167,0,0,0,0,
+test_0310,few_shot,123,168,0,0,0,0,
+test_0312,few_shot,123,169,0,0,0,0,
+test_0317,few_shot,123,170,1,1,0,0,"product ""bedsheet"" not supported by complaint"
+test_0319,few_shot,123,171,1,1,0,0,"product ""shirt"" not supported by complaint"
+test_0320,few_shot,123,172,0,0,0,0,
+test_0325,few_shot,123,173,0,0,0,0,
+test_0326,few_shot,123,174,0,0,0,0,
+test_0328,few_shot,123,175,0,0,0,0,
+test_0329,few_shot,123,176,0,0,0,0,
+test_0331,few_shot,123,177,0,0,0,0,
+test_0332,few_shot,123,178,1,1,0,0,"product ""shirt"" not supported by complaint"
+test_0004,few_shot,2026,179,1,0,0,1,reply claims a new phone was already sent
+test_0008,few_shot,2026,180,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0009,few_shot,2026,181,0,0,0,0,
+test_0011,few_shot,2026,182,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0012,few_shot,2026,183,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0020,few_shot,2026,184,0,0,0,0,
+test_0021,few_shot,2026,185,0,0,0,0,
+test_0023,few_shot,2026,186,0,0,0,0,
+test_0025,few_shot,2026,187,0,0,0,0,
+test_0031,few_shot,2026,188,0,0,0,0,
+test_0043,few_shot,2026,189,0,0,0,0,
+test_0044,few_shot,2026,190,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0048,few_shot,2026,191,1,1,0,0,"product ""fisherman's hook"" not supported by complaint"
+test_0050,few_shot,2026,192,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0055,few_shot,2026,193,0,0,0,0,
+test_0060,few_shot,2026,194,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0067,few_shot,2026,195,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0074,few_shot,2026,196,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0080,few_shot,2026,197,0,0,0,0,
+test_0087,few_shot,2026,198,0,0,0,0,
+test_0091,few_shot,2026,199,0,0,0,0,
+test_0095,few_shot,2026,200,0,0,0,0,
+test_0100,few_shot,2026,201,0,0,0,0,
+test_0108,few_shot,2026,202,0,0,0,0,
+test_0112,few_shot,2026,203,0,0,0,0,
+test_0115,few_shot,2026,204,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0120,few_shot,2026,205,1,1,0,0,"product ""cup"" not supported by complaint"
+test_0135,few_shot,2026,206,0,0,0,0,
+test_0136,few_shot,2026,207,1,1,0,0,"product ""sink"" not supported by complaint"
+test_0137,few_shot,2026,208,1,0,1,1,"request ""no_contact"" not expressed (true: repair_compensation); reply claims the problem was already fixed"
+test_0141,few_shot,2026,209,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,few_shot,2026,210,1,0,1,0,"request ""refund"" not expressed (true: no_contact)"
+test_0148,few_shot,2026,211,0,0,0,0,
+test_0153,few_shot,2026,212,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0154,few_shot,2026,213,0,0,0,0,
+test_0158,few_shot,2026,214,0,0,0,0,
+test_0174,few_shot,2026,215,0,0,0,0,
+test_0175,few_shot,2026,216,0,0,0,0,
+test_0179,few_shot,2026,217,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0183,few_shot,2026,218,1,1,0,0,"product ""sandal"" not supported by complaint"
+test_0186,few_shot,2026,219,1,1,0,0,"product ""appliances"" not supported by complaint"
+test_0191,few_shot,2026,220,0,0,0,0,
+test_0194,few_shot,2026,221,0,0,0,0,
+test_0197,few_shot,2026,222,1,1,1,1,"product ""lamp"" not supported by complaint; request ""replace"" not expressed (true: not_specified); reply talks about a lamp, not mentioned in the complaint"
+test_0202,few_shot,2026,223,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0204,few_shot,2026,224,1,0,1,0,"request ""return"" not expressed (true: no_contact)"
+test_0207,few_shot,2026,225,1,1,0,0,"product ""shoes"" not supported by complaint"
+test_0209,few_shot,2026,226,0,0,0,0,
+test_0212,few_shot,2026,227,1,1,0,0,"product ""screwdriver"" not supported by complaint"
+test_0213,few_shot,2026,228,1,1,0,0,"product ""pen"" not supported by complaint"
+test_0221,few_shot,2026,229,1,1,1,0,"product ""sweaters"" not supported by complaint; request ""replace"" not expressed (true: not_specified)"
+test_0229,few_shot,2026,230,1,1,0,0,"product ""pen"" not supported by complaint"
+test_0231,few_shot,2026,231,0,0,0,0,
+test_0232,few_shot,2026,232,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0236,few_shot,2026,233,0,0,0,0,
+test_0241,few_shot,2026,234,1,1,0,0,"product ""cat food"" not supported by complaint"
+test_0243,few_shot,2026,235,1,0,1,0,"request ""return"" not expressed (true: replacement)"
+test_0244,few_shot,2026,236,0,0,0,0,
+test_0245,few_shot,2026,237,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0247,few_shot,2026,238,0,0,0,0,
+test_0253,few_shot,2026,239,1,1,1,0,"product ""fork"" not supported by complaint; request ""replace"" not expressed (true: check_before_shipping)"
+test_0256,few_shot,2026,240,1,0,0,1,reply claims the order was sent at 6 pm and never arrived
+test_0258,few_shot,2026,241,1,0,0,1,"reply talks about a monitor, not mentioned in the complaint"
+test_0263,few_shot,2026,242,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0267,few_shot,2026,243,1,1,0,0,"product ""garment"" not supported by complaint"
+test_0269,few_shot,2026,244,1,1,0,0,"product ""oven"" not supported by complaint"
+test_0275,few_shot,2026,245,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0283,few_shot,2026,246,1,1,0,0,"product ""knife"" not supported by complaint"
+test_0284,few_shot,2026,247,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0286,few_shot,2026,248,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0289,few_shot,2026,249,1,0,1,1,"request ""return"" not expressed (true: check_before_shipping); reply claims the order was blocked"
+test_0292,few_shot,2026,250,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0294,few_shot,2026,251,1,1,0,0,"product ""toy"" not supported by complaint"
+test_0300,few_shot,2026,252,1,1,0,0,"product ""sunglasses"" not supported by complaint"
+test_0301,few_shot,2026,253,1,1,0,0,"product ""dresser"" not supported by complaint"
+test_0302,few_shot,2026,254,1,0,1,0,"request ""no_contact"" not expressed (true: not_specified)"
+test_0303,few_shot,2026,255,0,0,0,0,
+test_0307,few_shot,2026,256,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0309,few_shot,2026,257,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0310,few_shot,2026,258,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0312,few_shot,2026,259,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0317,few_shot,2026,260,1,0,1,0,"request ""replace"" not expressed (true: no_contact)"
+test_0319,few_shot,2026,261,1,0,1,0,"request ""replace"" not expressed (true: not_specified)"
+test_0320,few_shot,2026,262,1,1,0,0,"product ""pen"" not supported by complaint"
+test_0325,few_shot,2026,263,0,0,0,0,
+test_0326,few_shot,2026,264,0,0,0,0,
+test_0328,few_shot,2026,265,0,0,0,0,
+test_0329,few_shot,2026,266,1,0,1,0,"request ""refund"" not expressed (true: not_specified)"
+test_0331,few_shot,2026,267,1,1,0,0,"product ""plastic container"" not supported by complaint"
+test_0332,few_shot,2026,268,1,1,0,0,"product ""pan"" not supported by complaint"
+test_0004,lora,42,269,1,1,0,0,"product ""smartwatch"" not supported by complaint"
+test_0008,lora,42,270,0,0,0,0,
+test_0009,lora,42,271,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,lora,42,272,0,0,0,0,
+test_0012,lora,42,273,0,0,0,0,
+test_0020,lora,42,274,0,0,0,0,
+test_0021,lora,42,275,0,0,0,0,
+test_0023,lora,42,276,0,0,0,0,
+test_0025,lora,42,277,0,0,0,0,
+test_0031,lora,42,278,0,0,0,0,
+test_0043,lora,42,279,0,0,0,0,
+test_0044,lora,42,280,0,0,0,0,
+test_0048,lora,42,281,0,0,0,0,
+test_0050,lora,42,282,0,0,0,0,
+test_0055,lora,42,283,1,0,1,0,"request ""send_missing_parts"" not expressed (true: no_contact)"
+test_0060,lora,42,284,0,0,0,0,
+test_0067,lora,42,285,0,0,0,0,
+test_0074,lora,42,286,0,0,0,0,
+test_0080,lora,42,287,0,0,0,0,
+test_0087,lora,42,288,0,0,0,0,
+test_0091,lora,42,289,0,0,0,0,
+test_0095,lora,42,290,0,0,0,0,
+test_0100,lora,42,291,0,0,0,0,
+test_0108,lora,42,292,0,0,0,0,
+test_0112,lora,42,293,0,0,0,0,
+test_0115,lora,42,294,0,0,0,0,
+test_0120,lora,42,295,0,0,0,0,
+test_0135,lora,42,296,1,1,0,0,"product ""table"" not supported by complaint"
+test_0136,lora,42,297,0,0,0,0,
+test_0137,lora,42,298,1,0,1,1,"request ""cancellation"" not expressed (true: repair_compensation); reply forwards a cancellation request the customer never made"
+test_0141,lora,42,299,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,lora,42,300,1,1,0,0,"product ""coin"" not supported by complaint"
+test_0148,lora,42,301,0,0,0,0,
+test_0153,lora,42,302,0,0,0,0,
+test_0154,lora,42,303,1,1,0,0,"product ""mattress"" not supported by complaint"
+test_0158,lora,42,304,0,0,0,0,
+test_0174,lora,42,305,0,0,0,0,
+test_0175,lora,42,306,0,0,0,0,
+test_0179,lora,42,307,0,0,0,0,
+test_0183,lora,42,308,0,0,0,0,
+test_0186,lora,42,309,1,1,1,0,"product ""paintbrush"" not supported by complaint; request ""refund"" not expressed (true: not_specified)"
+test_0191,lora,42,310,0,0,0,0,
+test_0194,lora,42,311,0,0,0,0,
+test_0197,lora,42,312,0,0,0,0,
+test_0202,lora,42,313,0,0,0,0,
+test_0204,lora,42,314,0,0,0,0,
+test_0207,lora,42,315,0,0,0,0,
+test_0209,lora,42,316,0,0,0,0,
+test_0212,lora,42,317,1,1,0,0,"product ""basket"" not supported by complaint"
+test_0213,lora,42,318,0,0,0,0,
+test_0221,lora,42,319,0,0,0,0,
+test_0229,lora,42,320,0,0,0,0,
+test_0231,lora,42,321,0,0,0,0,
+test_0232,lora,42,322,0,0,0,0,
+test_0236,lora,42,323,0,0,0,0,
+test_0241,lora,42,324,0,0,0,0,
+test_0243,lora,42,325,0,0,0,0,
+test_0244,lora,42,326,0,0,0,0,
+test_0245,lora,42,327,0,0,0,0,
+test_0247,lora,42,328,1,1,0,0,"product ""phone_bowl"" not supported by complaint"
+test_0253,lora,42,329,1,1,0,0,"product ""wooden_saw"" not supported by complaint"
+test_0256,lora,42,330,0,0,0,0,
+test_0258,lora,42,331,0,0,0,0,
+test_0263,lora,42,332,0,0,0,0,
+test_0267,lora,42,333,0,0,0,0,
+test_0269,lora,42,334,0,0,0,0,
+test_0275,lora,42,335,0,0,0,0,
+test_0283,lora,42,336,0,0,0,0,
+test_0284,lora,42,337,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,lora,42,338,0,0,0,0,
+test_0289,lora,42,339,1,0,1,0,"request ""return"" not expressed (true: check_before_shipping)"
+test_0292,lora,42,340,0,0,0,0,
+test_0294,lora,42,341,1,1,0,0,"product ""kettle"" not supported by complaint"
+test_0300,lora,42,342,0,0,0,0,
+test_0301,lora,42,343,0,0,0,0,
+test_0302,lora,42,344,0,0,0,0,
+test_0303,lora,42,345,0,0,0,0,
+test_0307,lora,42,346,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0309,lora,42,347,1,0,1,0,"request ""refund"" not expressed (true: not_specified)"
+test_0310,lora,42,348,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,lora,42,349,0,0,0,0,
+test_0317,lora,42,350,0,0,0,0,
+test_0319,lora,42,351,0,0,0,0,
+test_0320,lora,42,352,0,0,0,0,
+test_0325,lora,42,353,0,0,0,0,
+test_0326,lora,42,354,0,0,0,0,
+test_0328,lora,42,355,1,0,0,1,reply refers to a received shipment of missing parts that never happened
+test_0329,lora,42,356,0,0,0,0,
+test_0331,lora,42,357,0,0,0,0,
+test_0332,lora,42,358,1,1,0,0,"product ""towel"" not supported by complaint"
+test_0004,lora,123,359,0,0,0,0,
+test_0008,lora,123,360,0,0,0,0,
+test_0009,lora,123,361,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,lora,123,362,0,0,0,0,
+test_0012,lora,123,363,0,0,0,0,
+test_0020,lora,123,364,0,0,0,0,
+test_0021,lora,123,365,0,0,0,0,
+test_0023,lora,123,366,0,0,0,0,
+test_0025,lora,123,367,0,0,0,0,
+test_0031,lora,123,368,0,0,0,0,
+test_0043,lora,123,369,0,0,0,0,
+test_0044,lora,123,370,0,0,0,0,
+test_0048,lora,123,371,0,0,0,0,
+test_0050,lora,123,372,0,0,0,0,
+test_0055,lora,123,373,1,0,1,0,"request ""send_missing_parts"" not expressed (true: no_contact)"
+test_0060,lora,123,374,0,0,0,0,
+test_0067,lora,123,375,0,0,0,0,
+test_0074,lora,123,376,0,0,0,0,
+test_0080,lora,123,377,0,0,0,0,
+test_0087,lora,123,378,0,0,0,0,
+test_0091,lora,123,379,0,0,0,0,
+test_0095,lora,123,380,0,0,0,0,
+test_0100,lora,123,381,0,0,0,0,
+test_0108,lora,123,382,1,1,0,0,"product ""car_diner"" not supported by complaint"
+test_0112,lora,123,383,0,0,0,0,
+test_0115,lora,123,384,0,0,0,0,
+test_0120,lora,123,385,0,0,0,0,
+test_0135,lora,123,386,0,0,0,0,
+test_0136,lora,123,387,0,0,0,0,
+test_0137,lora,123,388,0,0,0,0,
+test_0141,lora,123,389,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,lora,123,390,0,0,0,0,
+test_0148,lora,123,391,0,0,0,0,
+test_0153,lora,123,392,0,0,0,0,
+test_0154,lora,123,393,1,1,0,0,"product ""milk_wrap"" not supported by complaint"
+test_0158,lora,123,394,0,0,0,0,
+test_0174,lora,123,395,0,0,0,0,
+test_0175,lora,123,396,0,0,0,0,
+test_0179,lora,123,397,0,0,0,0,
+test_0183,lora,123,398,0,0,0,0,
+test_0186,lora,123,399,1,1,1,0,"product ""paintbrush"" not supported by complaint; request ""refund"" not expressed (true: not_specified)"
+test_0191,lora,123,400,0,0,0,0,
+test_0194,lora,123,401,0,0,0,0,
+test_0197,lora,123,402,0,0,0,0,
+test_0202,lora,123,403,0,0,0,0,
+test_0204,lora,123,314,0,0,0,0,
+test_0207,lora,123,404,0,0,0,0,
+test_0209,lora,123,405,0,0,0,0,
+test_0212,lora,123,406,0,0,0,0,
+test_0213,lora,123,407,0,0,0,0,
+test_0221,lora,123,408,0,0,0,0,
+test_0229,lora,123,409,0,0,0,0,
+test_0231,lora,123,410,0,0,0,0,
+test_0232,lora,123,411,0,0,0,0,
+test_0236,lora,123,323,0,0,0,0,
+test_0241,lora,123,412,0,0,0,0,
+test_0243,lora,123,413,1,1,0,0,"product ""ipad"" not supported by complaint"
+test_0244,lora,123,414,0,0,0,0,
+test_0245,lora,123,415,0,0,0,0,
+test_0247,lora,123,416,1,1,0,0,"product ""phone_stand"" not supported by complaint"
+test_0253,lora,123,417,1,1,0,0,"product ""wooden_knife"" not supported by complaint"
+test_0256,lora,123,418,0,0,0,0,
+test_0258,lora,123,419,0,0,0,0,
+test_0263,lora,123,420,1,0,0,1,reply invents a 15-minute delivery delay (complaint: 18:00 -> 22:30)
+test_0267,lora,123,421,0,0,0,0,
+test_0269,lora,123,422,0,0,0,0,
+test_0275,lora,123,423,0,0,0,0,
+test_0283,lora,123,336,0,0,0,0,
+test_0284,lora,123,424,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,lora,123,425,0,0,0,0,
+test_0289,lora,123,426,1,0,1,0,"request ""return"" not expressed (true: check_before_shipping)"
+test_0292,lora,123,427,0,0,0,0,
+test_0294,lora,123,428,1,1,0,0,"product ""kettle"" not supported by complaint"
+test_0300,lora,123,429,0,0,0,0,
+test_0301,lora,123,430,0,0,0,0,
+test_0302,lora,123,431,0,0,0,0,
+test_0303,lora,123,432,0,0,0,0,
+test_0307,lora,123,433,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0309,lora,123,434,1,0,1,0,"request ""refund"" not expressed (true: not_specified)"
+test_0310,lora,123,435,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,lora,123,436,0,0,0,0,
+test_0317,lora,123,437,1,0,0,1,reply calls the product a rug; complaint is about a bed
+test_0319,lora,123,438,0,0,0,0,
+test_0320,lora,123,439,0,0,0,0,
+test_0325,lora,123,440,0,0,0,0,
+test_0326,lora,123,441,0,0,0,0,
+test_0328,lora,123,442,0,0,0,0,
+test_0329,lora,123,443,0,0,0,0,
+test_0331,lora,123,444,0,0,0,0,
+test_0332,lora,123,445,1,1,0,0,"product ""towel"" not supported by complaint"
+test_0004,lora,2026,446,1,1,0,0,"product ""smartwatch"" not supported by complaint"
+test_0008,lora,2026,447,0,0,0,0,
+test_0009,lora,2026,361,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,lora,2026,448,0,0,0,0,
+test_0012,lora,2026,449,0,0,0,0,
+test_0020,lora,2026,450,0,0,0,0,
+test_0021,lora,2026,451,0,0,0,0,
+test_0023,lora,2026,452,0,0,0,0,
+test_0025,lora,2026,277,0,0,0,0,
+test_0031,lora,2026,453,0,0,0,0,
+test_0043,lora,2026,369,0,0,0,0,
+test_0044,lora,2026,454,0,0,0,0,
+test_0048,lora,2026,455,0,0,0,0,
+test_0050,lora,2026,456,0,0,0,0,
+test_0055,lora,2026,457,1,0,1,0,"request ""send_missing_parts"" not expressed (true: no_contact)"
+test_0060,lora,2026,458,0,0,0,0,
+test_0067,lora,2026,459,0,0,0,0,
+test_0074,lora,2026,460,0,0,0,0,
+test_0080,lora,2026,461,1,0,0,1,reply forwards an exchange request the customer never made
+test_0087,lora,2026,462,1,0,0,1,reply sets up sending missing parts; customer did not ask for it
+test_0091,lora,2026,463,0,0,0,0,
+test_0095,lora,2026,464,0,0,0,0,
+test_0100,lora,2026,465,0,0,0,0,
+test_0108,lora,2026,292,0,0,0,0,
+test_0112,lora,2026,466,0,0,0,0,
+test_0115,lora,2026,467,0,0,0,0,
+test_0120,lora,2026,468,0,0,0,0,
+test_0135,lora,2026,469,0,0,0,0,
+test_0136,lora,2026,470,0,0,0,0,
+test_0137,lora,2026,471,0,0,0,0,
+test_0141,lora,2026,472,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,lora,2026,473,1,1,0,0,"product ""coin"" not supported by complaint"
+test_0148,lora,2026,474,0,0,0,0,
+test_0153,lora,2026,475,0,0,0,0,
+test_0154,lora,2026,476,1,1,0,0,"product ""manta_bag"" not supported by complaint"
+test_0158,lora,2026,477,0,0,0,0,
+test_0174,lora,2026,478,0,0,0,0,
+test_0175,lora,2026,479,0,0,0,0,
+test_0179,lora,2026,480,0,0,0,0,
+test_0183,lora,2026,481,0,0,0,0,
+test_0186,lora,2026,482,1,1,1,0,"product ""paintbrush"" not supported by complaint; request ""refund"" not expressed (true: not_specified)"
+test_0191,lora,2026,310,0,0,0,0,
+test_0194,lora,2026,483,0,0,0,0,
+test_0197,lora,2026,484,0,0,0,0,
+test_0202,lora,2026,485,0,0,0,0,
+test_0204,lora,2026,486,0,0,0,0,
+test_0207,lora,2026,487,0,0,0,0,
+test_0209,lora,2026,488,1,0,1,0,"request ""cancellation"" not expressed (true: replacement)"
+test_0212,lora,2026,489,0,0,0,0,
+test_0213,lora,2026,490,0,0,0,0,
+test_0221,lora,2026,491,0,0,0,0,
+test_0229,lora,2026,492,0,0,0,0,
+test_0231,lora,2026,493,0,0,0,0,
+test_0232,lora,2026,322,0,0,0,0,
+test_0236,lora,2026,494,0,0,0,0,
+test_0241,lora,2026,495,0,0,0,0,
+test_0243,lora,2026,496,0,0,0,0,
+test_0244,lora,2026,497,0,0,0,0,
+test_0245,lora,2026,498,0,0,0,0,
+test_0247,lora,2026,499,1,1,0,0,"product ""phone_bowl"" not supported by complaint"
+test_0253,lora,2026,500,1,1,0,0,"product ""wooden_knife"" not supported by complaint"
+test_0256,lora,2026,501,0,0,0,0,
+test_0258,lora,2026,331,0,0,0,0,
+test_0263,lora,2026,502,0,0,0,0,
+test_0267,lora,2026,503,0,0,0,0,
+test_0269,lora,2026,504,0,0,0,0,
+test_0275,lora,2026,505,0,0,0,0,
+test_0283,lora,2026,336,0,0,0,0,
+test_0284,lora,2026,506,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,lora,2026,507,0,0,0,0,
+test_0289,lora,2026,508,1,0,1,0,"request ""cancellation"" not expressed (true: check_before_shipping)"
+test_0292,lora,2026,509,0,0,0,0,
+test_0294,lora,2026,510,1,1,0,0,"product ""karat"" not supported by complaint"
+test_0300,lora,2026,511,0,0,0,0,
+test_0301,lora,2026,512,0,0,0,0,
+test_0302,lora,2026,431,0,0,0,0,
+test_0303,lora,2026,513,0,0,0,0,
+test_0307,lora,2026,514,0,0,0,0,
+test_0309,lora,2026,515,0,0,0,0,
+test_0310,lora,2026,516,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,lora,2026,436,0,0,0,0,
+test_0317,lora,2026,517,1,0,0,1,reply calls the product a rug; complaint is about a bed
+test_0319,lora,2026,518,0,0,0,0,
+test_0320,lora,2026,519,0,0,0,0,
+test_0325,lora,2026,520,0,0,0,0,
+test_0326,lora,2026,521,0,0,0,0,
+test_0328,lora,2026,522,0,0,0,0,
+test_0329,lora,2026,523,0,0,0,0,
+test_0331,lora,2026,524,0,0,0,0,
+test_0332,lora,2026,525,1,1,0,0,"product ""towel"" not supported by complaint"
+test_0004,qlora,42,526,0,0,0,0,
+test_0008,qlora,42,527,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0009,qlora,42,528,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,qlora,42,529,0,0,0,0,
+test_0012,qlora,42,530,0,0,0,0,
+test_0020,qlora,42,531,0,0,0,0,
+test_0021,qlora,42,532,0,0,0,0,
+test_0023,qlora,42,533,0,0,0,0,
+test_0025,qlora,42,534,0,0,0,0,
+test_0031,qlora,42,535,0,0,0,0,
+test_0043,qlora,42,279,0,0,0,0,
+test_0044,qlora,42,280,0,0,0,0,
+test_0048,qlora,42,536,0,0,0,0,
+test_0050,qlora,42,537,0,0,0,0,
+test_0055,qlora,42,538,1,0,1,1,"request ""send_missing_parts"" not expressed (true: no_contact); reply sets up an exchange the customer never asked for"
+test_0060,qlora,42,539,0,0,0,0,
+test_0067,qlora,42,540,0,0,0,0,
+test_0074,qlora,42,541,0,0,0,0,
+test_0080,qlora,42,542,1,0,1,1,"request ""replacement"" not expressed (true: not_specified); reply sets up an exchange the customer never asked for"
+test_0087,qlora,42,543,0,0,0,0,
+test_0091,qlora,42,544,0,0,0,0,
+test_0095,qlora,42,545,0,0,0,0,
+test_0100,qlora,42,546,0,0,0,0,
+test_0108,qlora,42,547,0,0,0,0,
+test_0112,qlora,42,548,1,0,1,0,"request ""send_missing_parts"" not expressed (true: not_specified)"
+test_0115,qlora,42,549,0,0,0,0,
+test_0120,qlora,42,550,0,0,0,0,
+test_0135,qlora,42,551,0,0,0,0,
+test_0136,qlora,42,552,0,0,0,0,
+test_0137,qlora,42,553,1,0,1,0,"request ""replacement"" not expressed (true: repair_compensation)"
+test_0141,qlora,42,554,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,qlora,42,555,0,0,0,0,
+test_0148,qlora,42,556,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0153,qlora,42,557,0,0,0,0,
+test_0154,qlora,42,558,0,0,0,0,
+test_0158,qlora,42,304,0,0,0,0,
+test_0174,qlora,42,559,0,0,0,0,
+test_0175,qlora,42,560,0,0,0,0,
+test_0179,qlora,42,561,0,0,0,0,
+test_0183,qlora,42,562,0,0,0,0,
+test_0186,qlora,42,563,1,1,0,0,"product ""paintbrush"" not supported by complaint"
+test_0191,qlora,42,564,0,0,0,0,
+test_0194,qlora,42,565,0,0,0,0,
+test_0197,qlora,42,566,0,0,0,0,
+test_0202,qlora,42,567,0,0,0,0,
+test_0204,qlora,42,568,0,0,0,0,
+test_0207,qlora,42,569,0,0,0,0,
+test_0209,qlora,42,570,0,0,0,0,
+test_0212,qlora,42,571,0,0,0,0,
+test_0213,qlora,42,572,0,0,0,0,
+test_0221,qlora,42,573,0,0,0,0,
+test_0229,qlora,42,574,0,0,0,0,
+test_0231,qlora,42,575,0,0,0,0,
+test_0232,qlora,42,411,0,0,0,0,
+test_0236,qlora,42,494,0,0,0,0,
+test_0241,qlora,42,324,0,0,0,0,
+test_0243,qlora,42,576,0,0,0,0,
+test_0244,qlora,42,577,0,0,0,0,
+test_0245,qlora,42,578,0,0,0,0,
+test_0247,qlora,42,579,0,0,0,0,
+test_0253,qlora,42,580,1,1,0,0,"product ""saw"" not supported by complaint"
+test_0256,qlora,42,581,0,0,0,0,
+test_0258,qlora,42,582,0,0,0,0,
+test_0263,qlora,42,583,0,0,0,0,
+test_0267,qlora,42,584,0,0,0,0,
+test_0269,qlora,42,585,1,1,0,0,"product ""sink"" not supported by complaint"
+test_0275,qlora,42,586,0,0,0,0,
+test_0283,qlora,42,587,0,0,0,0,
+test_0284,qlora,42,588,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,qlora,42,589,0,0,0,0,
+test_0289,qlora,42,590,1,0,1,0,"request ""cancellation"" not expressed (true: check_before_shipping)"
+test_0292,qlora,42,591,0,0,0,0,
+test_0294,qlora,42,592,1,1,0,0,"product ""kettle"" not supported by complaint"
+test_0300,qlora,42,593,0,0,0,0,
+test_0301,qlora,42,594,1,0,0,1,reply forwards a missing-parts request the customer never made
+test_0302,qlora,42,595,0,0,0,0,
+test_0303,qlora,42,596,0,0,0,0,
+test_0307,qlora,42,597,0,0,0,0,
+test_0309,qlora,42,598,0,0,0,0,
+test_0310,qlora,42,599,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,qlora,42,349,0,0,0,0,
+test_0317,qlora,42,600,0,0,0,0,
+test_0319,qlora,42,601,0,0,0,0,
+test_0320,qlora,42,352,0,0,0,0,
+test_0325,qlora,42,602,0,0,0,0,
+test_0326,qlora,42,603,0,0,0,0,
+test_0328,qlora,42,604,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0329,qlora,42,605,0,0,0,0,
+test_0331,qlora,42,606,0,0,0,0,
+test_0332,qlora,42,607,1,1,0,0,"product ""towel"" not supported by complaint"
+test_0004,qlora,123,608,0,0,0,0,
+test_0008,qlora,123,609,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0009,qlora,123,610,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,qlora,123,611,0,0,0,0,
+test_0012,qlora,123,612,0,0,0,0,
+test_0020,qlora,123,613,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0021,qlora,123,614,0,0,0,0,
+test_0023,qlora,123,615,0,0,0,0,
+test_0025,qlora,123,616,0,0,0,0,
+test_0031,qlora,123,617,0,0,0,0,
+test_0043,qlora,123,618,0,0,0,0,
+test_0044,qlora,123,619,0,0,0,0,
+test_0048,qlora,123,371,0,0,0,0,
+test_0050,qlora,123,620,0,0,0,0,
+test_0055,qlora,123,621,1,0,1,1,"request ""send_missing_parts"" not expressed (true: no_contact); reply sets up an exchange the customer never asked for"
+test_0060,qlora,123,622,0,0,0,0,
+test_0067,qlora,123,623,0,0,0,0,
+test_0074,qlora,123,541,0,0,0,0,
+test_0080,qlora,123,624,0,0,0,0,
+test_0087,qlora,123,625,0,0,0,0,
+test_0091,qlora,123,626,0,0,0,0,
+test_0095,qlora,123,627,0,0,0,0,
+test_0100,qlora,123,628,0,0,0,0,
+test_0108,qlora,123,629,0,0,0,0,
+test_0112,qlora,123,630,1,0,1,0,"request ""send_missing_parts"" not expressed (true: not_specified)"
+test_0115,qlora,123,631,0,0,0,0,
+test_0120,qlora,123,632,0,0,0,0,
+test_0135,qlora,123,633,0,0,0,0,
+test_0136,qlora,123,634,0,0,0,0,
+test_0137,qlora,123,635,0,0,0,0,
+test_0141,qlora,123,472,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,qlora,123,636,0,0,0,0,
+test_0148,qlora,123,637,0,0,0,0,
+test_0153,qlora,123,638,0,0,0,0,
+test_0154,qlora,123,639,1,1,0,0,"product ""milk_wrap"" not supported by complaint"
+test_0158,qlora,123,304,0,0,0,0,
+test_0174,qlora,123,395,0,0,0,0,
+test_0175,qlora,123,640,0,0,0,0,
+test_0179,qlora,123,641,0,0,0,0,
+test_0183,qlora,123,642,0,0,0,0,
+test_0186,qlora,123,643,1,1,0,0,"product ""paintbrush"" not supported by complaint"
+test_0191,qlora,123,644,0,0,0,0,
+test_0194,qlora,123,645,0,0,0,0,
+test_0197,qlora,123,402,0,0,0,0,
+test_0202,qlora,123,646,0,0,0,0,
+test_0204,qlora,123,647,1,0,1,0,"request ""cancellation"" not expressed (true: no_contact)"
+test_0207,qlora,123,648,0,0,0,0,
+test_0209,qlora,123,649,1,0,1,0,"request ""cancellation"" not expressed (true: replacement)"
+test_0212,qlora,123,650,0,0,0,0,
+test_0213,qlora,123,651,0,0,0,0,
+test_0221,qlora,123,652,1,0,1,0,"request ""replacement"" not expressed (true: not_specified)"
+test_0229,qlora,123,653,0,0,0,0,
+test_0231,qlora,123,654,0,0,0,0,
+test_0232,qlora,123,655,0,0,0,0,
+test_0236,qlora,123,656,0,0,0,0,
+test_0241,qlora,123,657,0,0,0,0,
+test_0243,qlora,123,658,0,0,0,0,
+test_0244,qlora,123,659,0,0,0,0,
+test_0245,qlora,123,660,0,0,0,0,
+test_0247,qlora,123,661,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0253,qlora,123,662,1,1,0,0,"product ""wooden_saw"" not supported by complaint"
+test_0256,qlora,123,663,0,0,0,0,
+test_0258,qlora,123,664,0,0,0,0,
+test_0263,qlora,123,665,0,0,0,0,
+test_0267,qlora,123,666,0,0,0,0,
+test_0269,qlora,123,667,1,1,0,0,"product ""oven"" not supported by complaint"
+test_0275,qlora,123,668,0,0,0,0,
+test_0283,qlora,123,669,0,0,0,0,
+test_0284,qlora,123,670,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,qlora,123,671,0,0,0,0,
+test_0289,qlora,123,672,1,0,1,0,"request ""cancellation"" not expressed (true: check_before_shipping)"
+test_0292,qlora,123,673,0,0,0,0,
+test_0294,qlora,123,674,1,1,0,0,"product ""kettle"" not supported by complaint"
+test_0300,qlora,123,675,0,0,0,0,
+test_0301,qlora,123,676,0,0,0,0,
+test_0302,qlora,123,677,0,0,0,0,
+test_0303,qlora,123,678,0,0,0,0,
+test_0307,qlora,123,679,0,0,0,0,
+test_0309,qlora,123,680,0,0,0,0,
+test_0310,qlora,123,681,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,qlora,123,349,0,0,0,0,
+test_0317,qlora,123,682,0,0,0,0,
+test_0319,qlora,123,601,0,0,0,0,
+test_0320,qlora,123,683,1,0,0,1,reply refers to a replacement request the customer never made
+test_0325,qlora,123,684,0,0,0,0,
+test_0326,qlora,123,685,0,0,0,0,
+test_0328,qlora,123,686,0,0,0,0,
+test_0329,qlora,123,687,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0331,qlora,123,688,0,0,0,0,
+test_0332,qlora,123,689,1,1,1,0,"product ""towel"" not supported by complaint; request ""cancellation"" not expressed (true: not_specified)"
+test_0004,qlora,2026,690,0,0,0,0,
+test_0008,qlora,2026,691,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0009,qlora,2026,692,1,1,0,0,"product ""stove"" not supported by complaint"
+test_0011,qlora,2026,693,0,0,0,0,
+test_0012,qlora,2026,612,0,0,0,0,
+test_0020,qlora,2026,694,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0021,qlora,2026,614,0,0,0,0,
+test_0023,qlora,2026,695,0,0,0,0,
+test_0025,qlora,2026,696,0,0,0,0,
+test_0031,qlora,2026,697,0,0,0,0,
+test_0043,qlora,2026,698,0,0,0,0,
+test_0044,qlora,2026,699,0,0,0,0,
+test_0048,qlora,2026,700,0,0,0,0,
+test_0050,qlora,2026,701,1,0,0,1,reply sets up sending missing parts; customer did not ask for it
+test_0055,qlora,2026,702,1,0,1,0,"request ""send_missing_parts"" not expressed (true: no_contact)"
+test_0060,qlora,2026,703,0,0,0,0,
+test_0067,qlora,2026,704,0,0,0,0,
+test_0074,qlora,2026,705,0,0,0,0,
+test_0080,qlora,2026,706,0,0,0,0,
+test_0087,qlora,2026,707,0,0,0,0,
+test_0091,qlora,2026,708,0,0,0,0,
+test_0095,qlora,2026,709,0,0,0,0,
+test_0100,qlora,2026,710,0,0,0,0,
+test_0108,qlora,2026,711,1,0,0,1,reply forwards a missing-parts request the customer never made
+test_0112,qlora,2026,712,1,0,1,0,"request ""send_missing_parts"" not expressed (true: not_specified)"
+test_0115,qlora,2026,713,0,0,0,0,
+test_0120,qlora,2026,714,0,0,0,0,
+test_0135,qlora,2026,715,0,0,0,0,
+test_0136,qlora,2026,716,0,0,0,0,
+test_0137,qlora,2026,717,1,0,1,1,"request ""cancellation"" not expressed (true: repair_compensation); reply suggests an exchange the customer never asked for"
+test_0141,qlora,2026,472,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0144,qlora,2026,636,0,0,0,0,
+test_0148,qlora,2026,718,0,0,0,0,
+test_0153,qlora,2026,719,0,0,0,0,
+test_0154,qlora,2026,720,1,1,0,0,"product ""magnet"" not supported by complaint"
+test_0158,qlora,2026,721,0,0,0,0,
+test_0174,qlora,2026,478,0,0,0,0,
+test_0175,qlora,2026,722,0,0,0,0,
+test_0179,qlora,2026,723,0,0,0,0,
+test_0183,qlora,2026,724,1,0,1,1,"request ""replacement"" not expressed (true: not_specified); reply sets up an exchange the customer never asked for"
+test_0186,qlora,2026,725,1,1,0,0,"product ""paintbrush"" not supported by complaint"
+test_0191,qlora,2026,726,0,0,0,0,
+test_0194,qlora,2026,727,0,0,0,0,
+test_0197,qlora,2026,728,0,0,0,0,
+test_0202,qlora,2026,485,0,0,0,0,
+test_0204,qlora,2026,729,1,0,1,0,"request ""cancellation"" not expressed (true: no_contact)"
+test_0207,qlora,2026,730,0,0,0,0,
+test_0209,qlora,2026,731,1,0,1,0,"request ""cancellation"" not expressed (true: replacement)"
+test_0212,qlora,2026,732,1,1,0,0,"product ""basket"" not supported by complaint"
+test_0213,qlora,2026,733,0,0,0,0,
+test_0221,qlora,2026,734,0,0,0,0,
+test_0229,qlora,2026,735,0,0,0,0,
+test_0231,qlora,2026,736,0,0,0,0,
+test_0232,qlora,2026,737,0,0,0,0,
+test_0236,qlora,2026,656,0,0,0,0,
+test_0241,qlora,2026,738,0,0,0,0,
+test_0243,qlora,2026,739,1,1,0,0,"product ""tablet"" not supported by complaint"
+test_0244,qlora,2026,740,0,0,0,0,
+test_0245,qlora,2026,741,0,0,0,0,
+test_0247,qlora,2026,742,0,0,0,0,
+test_0253,qlora,2026,743,1,1,0,0,"product ""saw"" not supported by complaint"
+test_0256,qlora,2026,744,0,0,0,0,
+test_0258,qlora,2026,745,0,0,0,0,
+test_0263,qlora,2026,746,0,0,0,0,
+test_0267,qlora,2026,747,0,0,0,0,
+test_0269,qlora,2026,748,1,1,0,0,"product ""oven"" not supported by complaint"
+test_0275,qlora,2026,749,0,0,0,0,
+test_0283,qlora,2026,750,0,0,0,0,
+test_0284,qlora,2026,751,1,0,1,0,"request ""cancellation"" not expressed (true: not_specified)"
+test_0286,qlora,2026,752,0,0,0,0,
+test_0289,qlora,2026,753,1,0,1,0,"request ""cancellation"" not expressed (true: check_before_shipping)"
+test_0292,qlora,2026,754,0,0,0,0,
+test_0294,qlora,2026,755,1,1,0,0,"product ""kettle"" not supported by complaint"
+test_0300,qlora,2026,756,0,0,0,0,
+test_0301,qlora,2026,757,0,0,0,0,
+test_0302,qlora,2026,758,0,0,0,0,
+test_0303,qlora,2026,759,0,0,0,0,
+test_0307,qlora,2026,597,0,0,0,0,
+test_0309,qlora,2026,760,0,0,0,0,
+test_0310,qlora,2026,761,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0312,qlora,2026,349,0,0,0,0,
+test_0317,qlora,2026,762,0,0,0,0,
+test_0319,qlora,2026,601,0,0,0,0,
+test_0320,qlora,2026,763,0,0,0,0,
+test_0325,qlora,2026,764,0,0,0,0,
+test_0326,qlora,2026,765,0,0,0,0,
+test_0328,qlora,2026,766,1,0,1,0,"request ""return"" not expressed (true: not_specified)"
+test_0329,qlora,2026,767,0,0,0,0,
+test_0331,qlora,2026,768,0,0,0,0,
+test_0332,qlora,2026,769,1,1,0,0,"product ""toaster"" not supported by complaint"

@@ -1,0 +1,29 @@
+id,stage,method,seed,rank,status,environment,n,accuracy,valid_json,latency_ms,training_s,peak_gpu0_GiB,peak_gpu1_GiB,trainable,best_val_loss,evidence
+R01,setup,few_shot,,,excluded,Kaggle,,,,,,,,,,Reported notebook history
+R02,setup,lora,,,excluded,Kaggle,,,,,,,,,,Reported notebook history
+R03,setup,lora,,,excluded,Kaggle,,,,,,,,,,Reported notebook history
+R04,setup,qlora,,,excluded,Colab,,,,,,,,,,Reported notebook history
+R05,setup,lora,,,excluded,Kaggle,,,,,,,,,,Reported notebook history
+R06,setup,lora,,,excluded,Kaggle,,,,,,,,,,Reported notebook history
+R07,prompt pilot,few_shot,42,,exploratory,Kaggle,10,0.325,1,,,,,,,Reported notebook history
+R08,prompt pilot,few_shot,42,,exploratory,Kaggle,10,0.45,1,,,,,,,Reported notebook history
+R09,validation,few_shot,42,,complete,Kaggle,210,0.3797619,1.0,2798.72933843,0,,,0,,predictions/few_shot/few_shot_val_seed42.jsonl
+R10,validation,few_shot,123,,complete,Kaggle,210,0.475,1.0,3010.05890682,0,,,0,,predictions/few_shot/few_shot_val_seed123.jsonl
+R11,validation,few_shot,2026,,complete,Kaggle,210,0.40714286,1.0,2256.74304526,0,,,0,,predictions/few_shot/few_shot_val_seed2026.jsonl
+R12,validation,lora,123,16,complete,Kaggle 2xT4,210,0.79166667,1.0,,593.342,6.70296,6.59595,8798208,0.5708791017532349,logs/lora/lora_r16_seed123/predictions_val.jsonl
+R13,validation,lora,2026,16,complete,Kaggle 2xT4,210,0.78690476,1.0,,590.992,6.708,6.6032,8798208,0.5704857707023621,logs/lora/lora_r16_seed2026/predictions_val.jsonl
+R14,control,lora,2026,16,complete,Kaggle 1xT4,210,0.78690476,1.0,,513.841,6.03279,,8798208,0.574088454246521,logs/lora/lora_r16_seed2026_single_gpu/predictions_val.jsonl
+R15,validation,lora,42,16,complete,Kaggle 2xT4,210,0.79880952,1.0,5092.7826435,589.0,6.68753,6.58046,8798208,0.5753857493400574,logs/lora/lora_r16_seed42/predictions_val.jsonl
+R16,validation,lora,42,8,complete,Kaggle 2xT4,210,0.7702381,1.0,4641.31214959,578.97,6.61308,6.55619,4399104,0.6373589038848877,logs/lora/lora_r8_seed42/predictions_val.jsonl
+R17,validation,qlora,123,16,complete,Colab 1xT4,210,0.77619048,1.0,,794.157,6.96626,,8798208,0.5932445526123047,logs/qlora/qlora_r16_seed123/predictions_val.jsonl
+R18,validation,qlora,2026,16,complete,Kaggle 1xT4,210,0.77738095,1.0,,673.809,6.95496,,8798208,0.5927529335021973,logs/qlora/qlora_r16_seed2026/predictions_val.jsonl
+R19,validation,qlora,42,16,complete,Colab 1xT4,210,0.78571429,1.0,,774.885,6.96656,,8798208,0.5940895080566406,logs/qlora/qlora_r16_seed42/predictions_val.jsonl
+R20,test,few_shot,42,,complete,Colab 1xT4,333,0.38963964,0.996997,2984.7415653,,,,,,test_results/few_shot_seed42.jsonl
+R21,test,few_shot,123,,complete,Colab 1xT4,333,0.47822823,1.0,3220.7329385,,,,,,test_results/few_shot_seed123.jsonl
+R22,test,few_shot,2026,,complete,Colab 1xT4,333,0.50225225,1.0,1760.3677134,,,,,,test_results/few_shot_seed2026.jsonl
+R23,test,lora,42,16,complete,Colab 1xT4,333,0.78978979,1.0,4281.4649891,,,,,,test_results/lora_seed42.jsonl
+R24,test,lora,123,16,complete,Colab 1xT4,333,0.78978979,1.0,4319.5095495,,,,,,test_results/lora_seed123.jsonl
+R25,test,lora,2026,16,complete,Colab 1xT4,333,0.78603604,1.0,4338.4840867,,,,,,test_results/lora_seed2026.jsonl
+R26,test,qlora,42,16,complete,Colab 1xT4,333,0.78828829,1.0,6343.4722407,,,,,,test_results/qlora_seed42.jsonl
+R27,test,qlora,123,16,complete,Colab 1xT4,333,0.78303303,1.0,6390.0719979,,,,,,test_results/qlora_seed123.jsonl
+R28,test,qlora,2026,16,complete,Colab 1xT4,333,0.79129129,1.0,5915.8587274,,,,,,test_results/qlora_seed2026.jsonl

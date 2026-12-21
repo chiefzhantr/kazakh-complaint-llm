@@ -1,0 +1,10 @@
+{
+    "rank": 16,
+    "seed": 2026,
+    "training_time_sec": 513.8412526149999,
+    "peak_vram_gib": {
+        "gpu_0": 6.032790184020996
+    },
+    "best_eval_loss": 0.574088454246521,
+    "trainable_params": 8798208
+}
